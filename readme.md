@@ -6,118 +6,84 @@
 
 ## 🚀 Project Overview
 
-The **Data Jobs Analytics Dashboard** is an interactive Power BI project designed to analyze global data job trends, salary distribution, and hiring patterns.
+The Data Jobs Analytics Dashboard is an interactive Power BI project designed to analyze global data job trends, salary distribution, and hiring patterns.
 
-This dashboard transforms raw job data into actionable insights using advanced Power BI visualizations, KPIs, and drill-through capabilities.
-
-It enables dynamic filtering by job title and provides deep role-level salary intelligence.
+This dashboard transforms raw job data into meaningful insights through interactive visualizations, KPI indicators, and drill-through capabilities, enabling detailed role-level analysis.
 
 ---
 
 ## 🛠 Tools & Technologies Used
 
 - Power BI Desktop  
-- DAX (Data Analysis Expressions)  
+- Power Query (Data Cleaning & Transformation)  
 - Data Modeling  
-- Drill-Through Pages  
 - KPI Cards  
+- Drill-Through Pages  
 - Map Visualizations  
-- Scatter Plot Analysis  
-- Trend Analysis  
+- Scatter Plots  
 - Interactive Filters & Slicers  
+- Trend Analysis  
 
 ---
 
-# 📊 Main Dashboard
+## 📊 Main Dashboard
 
 ![Data Jobs Dashboard](assets/data_jobs_dashboard.png)
 
-### 🔎 Key Features
+### 📌 Key Highlights
 
-### 📌 KPIs Displayed
-- Total Job Count: **478K+**
-- Median Yearly Salary: **$113K**
-- Median Hourly Salary: **$48**
-- Salary Star Rating Indicator
-
-### 📈 Trend Analysis
-- Monthly job posting trend (2024)
-- Identifies hiring peaks and slowdowns
-
-### 💰 Salary Analysis
-- Hourly vs Yearly Salary scatter comparison
-- Role-based compensation clustering
-
-### 👔 Job Count by Role
-- Data Engineer leads in demand
-- Data Analyst and Data Scientist follow
-
-### 📊 Detailed Job Stats Table
-- Job Count
-- Yearly Median
-- Hourly Median
-- Trend Indicator per Role
+- Total Job Count: 478K+  
+- Median Yearly Salary: $113K  
+- Median Hourly Salary: $48  
+- Monthly Hiring Trend Analysis  
+- Role-wise Job Demand Comparison  
+- Salary Distribution by Job Title  
 
 ---
 
-# 🔍 Job Title Drill-Through Page
+## 🔍 Job Title Drill-Through Page
 
 ![Job Title Drill](assets/job_title_drill.png)
 
-This interactive drill-through page allows deep analysis of individual roles.
+This interactive page enables detailed analysis of individual job roles.
 
-### 📌 Drill Features (Example: Data Engineer)
+### Drill-Through Insights Include:
 
-- Yearly Salary Gauge: **$126K**
-- Hourly Salary Gauge: **$59**
-- Work From Home %
-- No Degree Mentioned %
-- Health Insurance %
-- Global Job Distribution Map
-- Hiring Platform Breakdown
-- Employment Type Distribution
-
-This feature enables granular decision-making at job-title level.
+- Yearly & Hourly Salary Overview  
+- Work From Home %  
+- No Degree Mentioned %  
+- Health Insurance Coverage %  
+- Global Job Distribution Map  
+- Hiring Platform Breakdown  
+- Employment Type Distribution  
 
 ---
 
 ## 📈 Key Insights
 
-- Data Engineer roles show highest demand and strong compensation.
-- Senior technical roles cluster at higher salary ranges.
-- Remote (WFH) opportunities are significantly present.
-- Full-time roles dominate hiring types.
-- Geography influences salary patterns globally.
+- Data Engineer roles show the highest demand and strong compensation.  
+- Senior technical roles cluster in higher salary ranges.  
+- Remote opportunities form a significant portion of listings.  
+- Full-time employment dominates across most roles.  
+- Salary patterns vary across geographic regions.  
 
 ---
 
 ## 🧠 What This Project Demonstrates
 
-✔ Power BI Data Modeling  
-✔ Advanced DAX Measures  
-✔ KPI & Gauge Visualizations  
+✔ Data Cleaning & Transformation using Power Query  
+✔ Interactive Dashboard Design  
 ✔ Drill-Through Functionality  
+✔ KPI-Based Performance Analysis  
 ✔ Business Intelligence Storytelling  
-✔ Global Salary Trend Analysis  
+✔ Salary & Hiring Trend Analysis  
 
 ---
 
 ## 📁 File Included
 
-`Salary_DashBoard.pbix`
-
+`Salary_DashBoard.pbix`  
 (Open using Power BI Desktop)
-
----
-
-## 🎯 Business Value
-
-This dashboard helps:
-
-- Job seekers identify high-paying roles  
-- Recruiters analyze hiring demand  
-- Analysts track salary patterns  
-- Students understand market skill value  
 
 ---
 
@@ -125,13 +91,13 @@ This dashboard helps:
 
 1. Download the `.pbix` file  
 2. Open in Power BI Desktop  
-3. Use Job Title filter  
-4. Right-click → Drill Through for deep analysis  
-5. Explore interactive visualizations  
+3. Use filters to explore job roles  
+4. Right-click on a job title to access drill-through insights  
+5. Interact with visuals for deeper analysis  
 
 ---
 
-# ⭐ Project Status
+## ⭐ Project Status
 
 ✅ Completed  
 📊 Fully Interactive  
