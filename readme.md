@@ -94,7 +94,7 @@ All data used in this project is included inside the `assets` folder.
 
 # 🔎 Drill-Through Functionality
 
-[Drill Through](assets/images/job_title_drill.png)
+![Job Title Drill](assets/job_title_drill.png)
 
 The dashboard allows users to perform role-level deep analysis.
 
