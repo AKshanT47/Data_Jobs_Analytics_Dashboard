@@ -58,7 +58,7 @@ All data used in this project is included inside the `assets` folder.
 
 # 📊 Dashboard Version 2.0 (Enhanced UI & Optimized Model)
 
-![Data Jobs Dashboard 2.0](assets/data_jobs_dashboard_2.0.png)
+![Data Jobs Dashboard 2.0](assets/images/data_jobs_dashboard_2.0.png)
 
 ## 🔹 Key KPIs (2.0)
 
@@ -80,7 +80,7 @@ All data used in this project is included inside the `assets` folder.
 
 # 📊 Dashboard Version 1.0 (Original)
 
-![Data Jobs Dashboard](assets/data_jobs_dashboard.png)
+![Data Jobs Dashboard](assets/images/data_jobs_dashboard.png)
 
 ## 🔹 Core Features (1.0)
 
@@ -93,6 +93,8 @@ All data used in this project is included inside the `assets` folder.
 ---
 
 # 🔎 Drill-Through Functionality
+
+[Drill Through](assets/images/job_title_drill.png)
 
 The dashboard allows users to perform role-level deep analysis.
 
