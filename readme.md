@@ -1,104 +1,162 @@
-# 📊 Data Jobs Analytics Dashboard (Power BI)
+# 📊 Data Jobs Analytics Dashboard | Power BI (Version 1.0 & 2.0)
 
-> 🚀 Interactive Power BI Dashboard | 📈 Salary Insights | 🌍 Global Job Analysis | 🔎 Drill-Through Enabled
-
----
-
-## 🚀 Project Overview
-
-The Data Jobs Analytics Dashboard is an interactive Power BI project designed to analyze global data job trends, salary distribution, and hiring patterns.
-
-This dashboard transforms raw job data into meaningful insights through interactive visualizations, KPI indicators, and drill-through capabilities, enabling detailed role-level analysis.
+> 🚀 End-to-End Business Intelligence Project  
+> 🌍 Global Data Jobs Market Analysis  
+> 💰 Salary Intelligence Dashboard  
+> 📁 Dataset Included (CSV)  
+> 🆕 Enhanced Version 2.0 Available  
 
 ---
 
-## 🛠 Tools & Technologies Used
+# 🚀 Project Overview
+
+The **Data Jobs Analytics Dashboard** is a comprehensive Power BI project designed to analyze global data job trends, salary distributions, skill demand, and hiring patterns.
+
+This repository contains:
+
+- ✅ Original Dashboard (Version 1.0)
+- 🆕 Enhanced Dashboard (Version 2.0)
+- 📂 Complete CSV Dataset Used
+- 📊 Dashboard Screenshots
+- 📈 Optimized DAX Measures & Data Modeling
+
+The project transforms raw job listing data into interactive, decision-support insights using Business Intelligence techniques.
+
+---
+
+# 🛠 Tools & Technologies Used
 
 - Power BI Desktop  
-- Power Query (Data Cleaning & Transformation)  
-- Data Modeling  
-- KPI Cards  
+- Power Query (ETL & Data Cleaning)  
+- DAX (Calculated Measures & KPIs)  
+- Data Modeling (Star Schema Approach)  
 - Drill-Through Pages  
+- KPI Cards  
 - Map Visualizations  
 - Scatter Plots  
-- Interactive Filters & Slicers  
-- Trend Analysis  
+- Interactive Slicers & Filters  
+- CSV Dataset  
 
 ---
 
-## 📊 Main Dashboard
+# 📂 Dataset Included
+
+All data used in this project is included inside the `assets` folder.
+
+
+## 📌 Dataset Fields Include:
+
+- Job Title  
+- Salary (Yearly & Hourly)  
+- Required Skills  
+- Country  
+- Employment Type  
+- Remote Work Indicator  
+- Benefits & Insurance Data  
+
+---
+
+# 📊 Dashboard Version 2.0 (Enhanced UI & Optimized Model)
+
+![Data Jobs Dashboard 2.0](assets/data_jobs_dashboard_2.0.png)
+
+## 🔹 Key KPIs (2.0)
+
+- Total Job Count: **479K+**
+- Median Yearly Salary: **$113K**
+- Median Hourly Salary: **$48**
+- Average Skills Per Job: **4.8**
+
+## 🔹 Improvements in Version 2.0
+
+- Modern UI Design
+- Improved KPI Card Styling
+- Optimized DAX Calculations
+- Enhanced Salary Analysis
+- Better Visual Alignment & Layout
+- Performance Optimization
+
+---
+
+# 📊 Dashboard Version 1.0 (Original)
 
 ![Data Jobs Dashboard](assets/data_jobs_dashboard.png)
 
-### 📌 Key Highlights
+## 🔹 Core Features (1.0)
 
-- Total Job Count: 478K+  
-- Median Yearly Salary: $113K  
-- Median Hourly Salary: $48  
-- Monthly Hiring Trend Analysis  
-- Role-wise Job Demand Comparison  
-- Salary Distribution by Job Title  
-
----
-
-## 🔍 Job Title Drill-Through Page
-
-![Job Title Drill](assets/job_title_drill.png)
-
-This interactive page enables detailed analysis of individual job roles.
-
-### Drill-Through Insights Include:
-
-- Yearly & Hourly Salary Overview  
-- Work From Home %  
-- No Degree Mentioned %  
-- Health Insurance Coverage %  
-- Global Job Distribution Map  
-- Hiring Platform Breakdown  
-- Employment Type Distribution  
+- Skill Popularity Analysis
+- Role-wise Salary Comparison
+- Hiring Trend Analysis
+- Job Demand Distribution
+- Basic Drill-Through Support
 
 ---
 
-## 📈 Key Insights
+# 🔎 Drill-Through Functionality
 
-- Data Engineer roles show the highest demand and strong compensation.  
-- Senior technical roles cluster in higher salary ranges.  
-- Remote opportunities form a significant portion of listings.  
-- Full-time employment dominates across most roles.  
-- Salary patterns vary across geographic regions.  
+The dashboard allows users to perform role-level deep analysis.
+
+### Users Can:
+
+1. Right-click on any Job Title  
+2. Navigate to detailed salary breakdown  
+3. Analyze Work From Home %  
+4. View No Degree Requirement %  
+5. Explore Health Insurance Coverage %  
+6. Examine Employment Type Distribution  
+7. Analyze Global Hiring Map  
 
 ---
 
-## 🧠 What This Project Demonstrates
+# 📈 Key Business Insights
 
+- Python and SQL dominate global skill demand.
+- Senior technical roles offer significantly higher salaries.
+- Data Engineers and ML Engineers show strong compensation growth.
+- Remote job listings form a major share of the market.
+- Full-time roles dominate hiring patterns.
+- Salary distribution varies significantly across countries.
+
+---
+
+# 🧠 What This Project Demonstrates
+
+✔ End-to-End BI Development Workflow  
 ✔ Data Cleaning & Transformation using Power Query  
-✔ Interactive Dashboard Design  
-✔ Drill-Through Functionality  
-✔ KPI-Based Performance Analysis  
-✔ Business Intelligence Storytelling  
-✔ Salary & Hiring Trend Analysis  
+✔ Advanced DAX Measure Creation  
+✔ KPI-Based Dashboard Storytelling  
+✔ Drill-Through Navigation  
+✔ Business Intelligence Design Thinking  
+✔ Portfolio-Level Power BI Project  
 
 ---
 
-## 📁 File Included
+# 📁 Project Files
 
-`Salary_DashBoard.pbix`  
-(Open using Power BI Desktop)
 
 ---
 
-## 📌 How to Use
+# ▶ How to Use
 
-1. Download the `.pbix` file  
-2. Open in Power BI Desktop  
-3. Use filters to explore job roles  
-4. Right-click on a job title to access drill-through insights  
-5. Interact with visuals for deeper analysis  
+1. Clone or download the repository  
+2. Open the `.pbix` file using Power BI Desktop  
+3. Use slicers (Job Title / Country)  
+4. Interact with KPIs and visuals  
+5. Use drill-through for detailed role-level insights  
 
 ---
 
-## ⭐ Project Status
+# ⭐ Project Status
 
 ✅ Completed  
 📊 Fully Interactive  
+📁 Dataset Included  
 🚀 Portfolio Ready  
+🆕 Version 2.0 Enhanced  
+
+---
+
+# 👨‍💻 Author
+
+**Akshant Kumar**  
+Power BI Developer | Data Analytics Enthusiast  
